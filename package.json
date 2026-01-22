@@ -18,7 +18,7 @@
     "antd": "^5.24.7",
     "html2canvas-pro": "^1.5.8",
     "jspdf": "^3.0.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router": "^7.5.1",
