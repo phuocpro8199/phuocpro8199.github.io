@@ -17,7 +17,7 @@
     "@tailwindcss/vite": "^4.1.4",
     "antd": "^5.24.7",
     "html2canvas-pro": "^1.5.8",
-    "jspdf": "^3.0.1",
+    "jspdf": "^4.1.0",
     "lodash": "^4.17.21",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
